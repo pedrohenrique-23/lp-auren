@@ -67,7 +67,7 @@ O Intersection Observer adiciona a classe `is-visible` quando elementos entram n
 
 ## Verificações executadas
 
-O JavaScript passou em `node --check`. Um script de inspeção confirmou arquivos requeridos, seções e rota declarada; a análise do HTML confirmou IDs únicos, âncoras internas resolvidas e atributo `alt` em todas as imagens. O servidor local respondeu com HTTP 200 para a página, CSS, JavaScript, favicon e manifesto de rotas. No navegador do Preview, foram observadas capturas em 1440 px, 390 px e 320 px de largura; as cinco imagens carregaram com dimensões naturais válidas, e o menu mobile abriu e fechou via Escape com o estado ARIA correto. Não foram executados Lighthouse, medições de performance ou testes em outros navegadores.
+O JavaScript passou em `node --check`. Um script de inspeção confirmou arquivos requeridos, seções e rota declarada; a análise do HTML confirmou IDs únicos, âncoras internas resolvidas e atributo `alt` em todas as imagens. O servidor local respondeu com HTTP 200 para a página, CSS, JavaScript, favicon e manifesto de rotas. No navegador do Preview, foram observadas capturas em 1440 px, 390 px e 320 px de largura; as cinco imagens carregaram com dimensões naturais válidas, e o menu mobile abriu e fechou via Escape com o estado ARIA correto. A rolagem real confirmou o acionamento do reveal em quatro imagens, e as fotos preencheram os quadros sem sobras. Não foram executados Lighthouse, medições de performance ou testes em outros navegadores.
 
 ## Limitações conhecidas
 
