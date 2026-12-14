@@ -39,11 +39,11 @@ auren/
 ├── TODO.md
 ├── README.md
 └── assets/
-    ├── images/
+    ├── images/ (cinco fotografias WebP usadas no site)
     └── videos/
 ```
 
-As imagens são geradas para este conceito e armazenadas no Manus Managed Storage. O HTML usa os caminhos `/manus-storage/async-images/...` fornecidos pelo serviço. Em uma hospedagem independente, substitua-os por arquivos locais próprios em `assets/images/` e ajuste `src`, `preload` e `og:image` em `index.html`. Não há vídeos neste projeto; `assets/videos/` fica reservado conforme a estrutura inicial.
+As cinco fotografias conceituais são distribuídas em `assets/images/` e referenciadas por caminhos relativos, compatíveis com o subcaminho do GitHub Pages (`/lp-auren/`). O metadado Open Graph aponta para a imagem publicada no GitHub Pages. Não há vídeos neste projeto; `assets/videos/` fica reservado conforme a estrutura inicial.
 
 ## Execução local
 
@@ -54,8 +54,6 @@ python3 -m http.server 3000
 ```
 
 Abra `http://localhost:3000`. Também é possível usar qualquer servidor estático equivalente. Não abra o HTML diretamente como `file://`, pois alguns recursos do navegador funcionam melhor em um servidor HTTP.
-
-**Nota sobre as imagens:** os caminhos gerenciados `/manus-storage/` são resolvidos no Preview/hospedagem do projeto. As cinco imagens foram verificadas no Preview e carregaram com dimensões naturais válidas. Para que as fotografias apareçam fora desse ambiente, faça download das imagens finais geradas e coloque-as em `assets/images/`, depois atualize os cinco caminhos de imagem em `index.html`.
 
 ## Créditos visuais
 
@@ -72,12 +70,11 @@ O JavaScript passou em `node --check`. Um script de inspeção confirmou arquivo
 ## Limitações conhecidas
 
 - A identidade e os três modelos são ficcionais e não representam especificações ou ofertas comerciais.
-- Os caminhos de Managed Storage exigem o ambiente Manus; para distribuição independente, substitua os recursos por arquivos locais com licença adequada.
+- As imagens incluídas são arquivos WebP gerados para o conceito AUREN.
 - Não foram adicionados links sociais nem canais de contato fictícios.
 - A renderização e o comportamento podem variar entre navegadores; verifique em dispositivos e navegadores-alvo antes de publicar.
 
 ## Melhorias futuras
 
-- Baixar e incluir cópias locais otimizadas das imagens geradas para distribuição independente.
-- Configurar uma URL canônica e imagem Open Graph definitiva quando existir um domínio de publicação.
+- Configurar uma URL canônica definitiva se o projeto passar a usar domínio próprio.
 - Fazer uma rodada de verificação manual em navegadores e tamanhos de tela adicionais e medir performance após definir a hospedagem final.
